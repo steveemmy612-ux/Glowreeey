@@ -1,0 +1,6 @@
+{
+  "name": "ClearPort",
+  "description": "B2B maritime financial operations platform for US ocean freight importers to audit demurrage and detention invoices, manage shipments and containers, and track disputes and recoveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
